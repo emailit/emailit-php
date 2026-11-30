@@ -9,7 +9,7 @@ The official PHP SDK for the [Emailit](https://emailit.com) Email API.
 ## Requirements
 
 - PHP 8.1+
-- [Guzzle](https://github.com/guzzle/guzzle) 7.5+
+- [Guzzle](https://github.com/guzzle/guzzle) 7.5+ or 8
 
 ## Installation
 
