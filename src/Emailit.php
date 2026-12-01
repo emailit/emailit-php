@@ -4,7 +4,7 @@ use Emailit\EmailitClient;
 
 class Emailit
 {
-    public const VERSION = '2.0.2';
+    public const VERSION = '2.1.0';
 
     /**
      * Creates a new Emailit client with the given API key.
